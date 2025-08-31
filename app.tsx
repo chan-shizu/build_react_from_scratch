@@ -1,10 +1,15 @@
 // ---- Library --- //
-const React= {
-   createElement: (...args) => {
-       console.log(args);
-   },
+const React = {
+  createElement: (tag, props, ...children) => {
+    const el = {
+      tag,
+      props,
+      children,
+    };
+    console.log(el);
+    return el;
+  },
 };
-
 
 // ---- Application ---
 const App = (
