@@ -1,15 +1,15 @@
-### typescriptの環境構築(feature/1_1_typescript_environment_construction)
-typescriptをインストール
+### typescriptの環境構築(feature/1_1_Setting_Things_up)
+(1) typescriptをインストール
 ```
 npm i -D typescript
 ```
 
-typescriptの初期化処理
+(2) typescriptの初期化処理
 ```
 npx tsc --init
 ```
 
-設定ファイルを修正
+(3) 設定ファイルを修正
 ```
 "jsx": "react",  
 ```
@@ -18,5 +18,14 @@ npx tsc --init
 "strict": false /* Enable all strict type-checking options. */,
 ```
 
-### htmlとjavascriptのファイルを作成
 
+(4) index.htmlとapp.tsxを追加
+
+(5) 一旦実行
+以下のコマンドを実行
+```
+npm run dev
+npx serve .
+```
+
+### 
