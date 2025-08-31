@@ -30,3 +30,8 @@ npx serve .
 
 ### 1.2 Our First JSX
 
+### 1.3 feature/1_3_Introducing_Virtual_DOM
+
+### 1.4 feature/1_4_ReactElement_vs_ReactComponent     
+
+### 1.5 Let’s Render our VirtualDOM (renderer)
