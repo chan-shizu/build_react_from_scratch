@@ -1,4 +1,4 @@
-### typescriptの環境構築(feature/1_1_Setting_Things_up)
+### 1.1 typescriptの環境構築(feature/1_1_Setting_Things_up)
 (1) typescriptをインストール
 ```
 npm i -D typescript
@@ -28,4 +28,5 @@ npm run dev
 npx serve .
 ```
 
-### 
+### 1.2 Our First JSX
+
